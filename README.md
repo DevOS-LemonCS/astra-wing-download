@@ -8,7 +8,7 @@ A jet girl action game in development. This is an early test build (round 94), s
 3. Windows may warn about an unknown app, because this test build is not signed. If you trust the person who sent you here, choose "More info", then "Run anyway".
 
 ## Android phone
-Download `hildr-round94.apk` and open it. Your phone will ask you to allow apps from this source. The phone version has only been started on an emulator so far, not on a real phone.
+Download `hildr-round94.apk` and open it. Your phone will ask you to allow apps from this source.
 
 ## Good to know
 - Play starts Level 1. Level select has the giant squid and Island 4 with the last boss, Skyray.
